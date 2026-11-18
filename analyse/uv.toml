@@ -1,0 +1,2 @@
+# Ta bare inn versjoner som har vært ute i minst 7 dager (uv 0.9.17 eller nyere)
+exclude-newer = "7 days"

@@ -1,0 +1,13 @@
+# dbt: profiles.yml ligger i ~/.dbt/, ikke i repoet. Hemmeligheter hentes fra miljøet.
+saldo_analyse:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      # Helst key-pair eller SSO i stedet for passord
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH') }}"
+      warehouse: ANALYSE_WH
+      database: ANALYSE
+      schema: DEV

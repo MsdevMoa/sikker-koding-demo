@@ -1,0 +1,5 @@
+# Lås til én eksakt versjon, ikke et intervall som [">=1.0.0", "<2.0.0"].
+# `dbt deps` skriver package-lock.yml (dbt 1.7+). Commit den filen.
+packages:
+  - package: dbt-labs/dbt_utils
+    version: 1.3.0

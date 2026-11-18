@@ -1,0 +1,24 @@
+# Hemmeligheter og lokale innstillinger
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+profiles.yml
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# .NET
+bin/
+obj/
+
+# dbt
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/

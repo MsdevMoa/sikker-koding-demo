@@ -1,0 +1,7 @@
+# Nice to have: stopp hemmeligheter på din egen maskin, før de blir en commit.
+#   pip install pre-commit && pre-commit install && pre-commit autoupdate
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.28.0
+    hooks:
+      - id: gitleaks

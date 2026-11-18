@@ -1,0 +1,6 @@
+name: saldo_analyse
+version: "1.0.0"
+config-version: 2
+profile: saldo_analyse   # profiles.yml ligger IKKE i repoet. Hemmeligheter hentes med env_var().
+
+model-paths: ["models"]
